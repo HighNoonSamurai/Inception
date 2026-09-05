@@ -1,0 +1,17 @@
+# Ignore environment files containing sensitive credentials
+srcs/.env
+.env
+
+# Ignore secrets directory
+secrets/
+
+# Ignore documentation with credentials
+skills.md
+*.md
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
